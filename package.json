@@ -1,0 +1,52 @@
+{
+  "name": "opencode-multiple-trial",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "/multiple: 复制当前工作目录为同级副本，并把当前会话(跨 compact)的全部历史用户消息做成可滚动多选弹窗，选完后可复制到剪贴板 / 编辑后发送 / 直接发送。",
+  "license": "GPL-3.0-only",
+  "author": "ItheaValgulious",
+  "homepage": "https://github.com/itheamyvalgulious/opencode-multiple-trial#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/itheamyvalgulious/opencode-multiple-trial.git"
+  },
+  "bugs": {
+    "url": "https://github.com/itheamyvalgulious/opencode-multiple-trial/issues"
+  },
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "multiple",
+    "history",
+    "multi-select",
+    "tui"
+  ],
+  "exports": {
+    ".": "./index.ts",
+    "./tui": "./tui.ts"
+  },
+  "files": [
+    "index.ts",
+    "tui.ts",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE",
+    "tsconfig.json"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "@opentui/core": ">=0.8.0",
+    "@opentui/solid": ">=0.8.0",
+    "solid-js": ">=1.9.0"
+  },
+  "devDependencies": {
+    "@opencode/plugin": "2.2.5",
+    "@opentui/core": "^0.8.1",
+    "@opentui/solid": "^0.8.1",
+    "@types/node": "^24.0.0",
+    "solid-js": "1.9.12",
+    "typescript": "^5.9.0"
+  }
+}
